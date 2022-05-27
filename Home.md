@@ -1,3 +1,3 @@
 Welcome to the DDLC-MonikaInKernel wiki!
-![monikawiki](https://user-images.githubusercontent.com/74940000/170503680-731a62c1-d2e7-4dea-a409-512a124bf081.png)
 
+![monikawiki2](https://user-images.githubusercontent.com/74940000/170628666-ca6e6fca-9033-44a2-b480-2ebf14a86213.png)
